@@ -1,5 +1,11 @@
 # Changelog
 
+## 4.9.0
+
+- Mapnik core v4.4.0
+- node target v26.13.1
+- tape v5.10.3
+
 ## 4.8.2
 
 - Mapnik core v4.3.2
