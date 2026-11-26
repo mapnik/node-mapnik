@@ -110,7 +110,11 @@ On macOS and Linux:
 
 * Ensure `mapnik-config` program is available and on your `${PATH}`.
 
-* `npm install --build-from-source`
+*
+```
+npm run build
+npm install
+```
 
 * To "prebuild" binaries `npm run prebuildify`
 
