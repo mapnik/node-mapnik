@@ -35,6 +35,7 @@
   "license": "BSD-3-Clause",
   "dependencies": {
     "node-addon-api": "^8.9.2",
+    "node-gyp": "^13.1.0",
     "node-gyp-build": "^4.8.4",
     "prebuildify": "^6.0.1"
   },
@@ -52,7 +53,7 @@
   },
   "scripts": {
     "test": "tape test/*.test.js",
-    "install": "node-gyp-build",
+    "build" : "node-gyp configure && node-gyp build",
     "prebuildify": "prebuildify --napi --strip --target 26.13.1",
     "preinstall": "./scripts/preinstall.sh",
     "postinstall": "./scripts/postinstall.sh"
