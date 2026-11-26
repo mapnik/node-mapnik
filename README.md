@@ -96,7 +96,11 @@ Note: If using GitHub NPM registry consult "[Installing a package](https://docs.
 @mapnik:registry=https://npm.pkg.github.com
 //npm.pkg.github.com/:_authToken=XXXXXXXXXXXXXXXXXXXXXXXXX
 ```
-Note: This will install the latest node-mapnik 4.6.x series, which is recommended.
+NOTE: In npm >=12, dependency install scripts are blocked by default unless they match an approval in your project’s `allowScripts` field. You can manage approvals in package.json or use npm’s script-management commands e.g -
+
+```bash
+npm config set allow-scripts=@mapnik/mapnik --location=user
+```
 
 
 
